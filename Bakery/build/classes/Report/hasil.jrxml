@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="c8cc80c4-92ec-4965-8346-cd4407ae7ed1">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT
+     hasil.`produk_dibeli` AS hasil_produk_dibeli,
+     hasil.`produk_terkait` AS hasil_produk_terkait,
+     hasil.`dukungan` AS hasil_dukungan,
+     hasil.`kepercayaan` AS hasil_kepercayaan,
+     hasil.`saran_penataan` AS hasil_saran_penataan,
+     hasil.`tanggal` AS hasil_tanggal
+FROM
+     `hasil` hasil]]>
+	</queryString>
+	<field name="hasil_produk_dibeli" class="java.lang.String"/>
+	<field name="hasil_produk_terkait" class="java.lang.String"/>
+	<field name="hasil_dukungan" class="java.lang.Double"/>
+	<field name="hasil_kepercayaan" class="java.lang.Double"/>
+	<field name="hasil_saran_penataan" class="java.lang.String"/>
+	<field name="hasil_tanggal" class="java.sql.Date"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="325" y="17" width="149" height="20" uuid="c0f40ca9-bb6c-4bec-822f-3f44a9c9b095"/>
+				<textElement>
+					<font fontName="Times New Roman" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Wahyu Bakery & Cake]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="196" y="52" width="411" height="20" uuid="8ee154da-d274-41be-810b-ea856de4f70d"/>
+				<textElement>
+					<font fontName="Times New Roman" size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[Ruko Patriot Square, Jl. Patriot, RT.005/RW.006B, Kranji, Kec. Bekasi Bar., Kota Bks, Jawa Barat]]></text>
+			</staticText>
+			<line>
+				<reportElement x="121" y="70" width="555" height="2" uuid="33596170-6e4e-4d1a-8d5a-3900780741ab"/>
+			</line>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch">
+			<staticText>
+				<reportElement x="257" y="0" width="286" height="20" uuid="86e25ca8-10bd-4f5a-a620-fbeeb53b42e0"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" size="12" isBold="false"/>
+				</textElement>
+				<text><![CDATA[LAPORAN HASIL ASOSIASI ]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="20" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="92" height="20" uuid="a44bd839-bde1-48ea-ada9-c6831cca224e"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[produk dibeli]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="92" y="0" width="92" height="20" uuid="2b2ebeeb-6b87-49a3-9a65-5b532dae8a4b"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[produk terkait]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="184" y="0" width="73" height="20" uuid="149db13c-adce-4940-9004-d95120609548"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[dukungan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="257" y="0" width="92" height="20" uuid="b567e103-c95d-4e23-9165-ad6f1b2630dc"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[kepercayaan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="349" y="0" width="378" height="20" uuid="4ce610c1-1c94-434c-8877-5aed04491eb1"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[saran penataan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="727" y="0" width="75" height="20" uuid="e48b7985-b6b1-4e3a-8844-31f4ade7d9b0"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[tanggal]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="92" height="20" uuid="7fc885b1-ee8f-4a98-acbf-bc13384a0159"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{hasil_produk_dibeli}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="92" y="0" width="92" height="20" uuid="7f43280c-62f2-4b4d-8434-a19adb3169ce"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{hasil_produk_terkait}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="184" y="0" width="73" height="20" uuid="1d371f42-38aa-427b-8a35-9f60fb457b15"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{hasil_dukungan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="257" y="0" width="92" height="20" uuid="d8388019-4fd0-4fd2-90b8-d77630982566"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{hasil_kepercayaan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="349" y="0" width="378" height="20" uuid="b17b8b3e-4045-4570-88d8-0788dfb141d8"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{hasil_saran_penataan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="727" y="0" width="75" height="20" uuid="45a79792-22aa-418c-8736-ed5fd22286aa"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{hasil_tanggal}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="175" splitType="Stretch">
+			<staticText>
+				<reportElement x="620" y="129" width="182" height="20" uuid="97cb2afa-0b84-4647-b785-b989f83d1b03"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[(        Hj. Eni         )]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="620" y="50" width="182" height="20" uuid="23c0c5b1-e765-4082-b303-7b79df832d46"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Bekasi, 10 / Juli / 2025]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>

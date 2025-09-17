@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="367c0923-fa01-4021-b419-d0f46d843aad">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT
+     itemset_1.`id` AS itemset_1_id,
+     itemset_1.`produk_dibeli` AS itemset_1_produk_dibeli,
+     itemset_1.`dukungan` AS itemset_1_dukungan,
+     itemset_1.`tanggal` AS itemset_1_tanggal
+FROM
+     `itemset_1` itemset_1]]>
+	</queryString>
+	<field name="itemset_1_id" class="java.lang.Integer"/>
+	<field name="itemset_1_produk_dibeli" class="java.lang.String"/>
+	<field name="itemset_1_dukungan" class="java.lang.Double"/>
+	<field name="itemset_1_tanggal" class="java.sql.Date"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="75" y="43" width="409" height="20" uuid="dd794fa9-1f3b-4865-908b-657735477181"/>
+				<textElement>
+					<font fontName="Times New Roman" size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[Ruko Patriot Square, Jl. Patriot, RT.005/RW.006B, Kranji, Kec. Bekasi Bar., Kota Bks, Jawa Barat]]></text>
+			</staticText>
+			<line>
+				<reportElement x="1" y="63" width="555" height="2" uuid="9c815ed4-1dde-4f59-ba49-a66a8bc4e2bd"/>
+			</line>
+			<staticText>
+				<reportElement x="204" y="10" width="148" height="20" uuid="072c16c0-88c6-43e8-8d1c-069db1398cf2"/>
+				<textElement>
+					<font fontName="Times New Roman" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Wahyu Bakery & Cake]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch">
+			<staticText>
+				<reportElement x="130" y="3" width="288" height="20" uuid="682aacd4-f43b-4012-9d65-14955f20c014"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" size="12" isBold="false"/>
+				</textElement>
+				<text><![CDATA[LAPORAN DATA ITEMSET 1]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="20" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="138" height="20" uuid="4c35dabb-64ed-4dd1-81fe-211da307384b"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="138" y="0" width="138" height="20" uuid="80ca963e-c417-475e-9284-04e763e41c50"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[produk dibeli]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="276" y="0" width="98" height="20" uuid="6803ec16-3b19-4184-af5e-6f6c2be9454b"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[dukungan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="374" y="0" width="178" height="20" uuid="63b1eee9-0e1a-430f-93be-678108c6b9a9"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[tanggal]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="138" height="20" uuid="d868eddd-0903-4e62-abfe-fbf2a53c2063"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{itemset_1_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="138" y="0" width="138" height="20" uuid="55a0b457-45e3-40ce-8efd-76794e765dfd"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{itemset_1_produk_dibeli}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="276" y="0" width="98" height="20" uuid="7f26a6e6-af11-4de1-8c46-482fbad8b04f"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{itemset_1_dukungan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="374" y="0" width="178" height="20" uuid="dc686411-7d05-4068-895c-55d6fe0352c4"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{itemset_1_tanggal}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="176" splitType="Stretch">
+			<staticText>
+				<reportElement x="393" y="144" width="110" height="20" uuid="58b60429-a9ba-43af-8738-f52f15a0a9fc"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[(        Hj. Eni         )]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="393" y="68" width="129" height="20" uuid="79eeee76-83f4-4fcf-a1f9-6addbc5aee73"/>
+				<textElement>
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Bekasi,  10 / Juli / 2025]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>
